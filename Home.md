@@ -1,3 +1,4 @@
 - [The Complete Machine](The-Complete-Machine)
 - [To Run - Machine](To-Run-Machine)
 - [Type of State Charts](Type-of-State-Charts)
+- [States](States)
