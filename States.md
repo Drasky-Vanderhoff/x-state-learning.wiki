@@ -1,6 +1,4 @@
-# States #
-
-## Definitions ##
+# Definitions #
 
 ```javascript
 {
@@ -15,5 +13,5 @@
 }
 ```
 
-## Methods ##
+# Methods #
     - 
