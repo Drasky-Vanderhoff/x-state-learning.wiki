@@ -1,0 +1,2 @@
+- Use Interpret function to create service and assign callbacks to transitions.
+- Start service and send events
